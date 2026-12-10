@@ -20,3 +20,4 @@ SkyShooter 배포 파일(PC zip, Android APK)과 `version.json` 만 올리는 �
 1. 게임 프로젝트 설정의 버전(`Config/DefaultGame.ini` 의 `ProjectVersion`)을 올리고 빌드
 2. 여기서 새 릴리스 만들기: 태그 `v<버전>` (예: `v0.3.0`), PC zip 과 APK 첨부
 3. `version.json` 의 `version` 도 같은 값으로 고침
+4. FeedBack URL : https://docs.google.com/forms/d/1ranGTml563_ncSp0z0dJStL3AzjiuW7zE282pj561AU/edit
